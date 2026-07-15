@@ -1,0 +1,21 @@
+# Local Terraform state & working dirs
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files that may hold secrets/real IPs
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# Plan output
+*.tfplan
+tfplan
+
+# Editor / OS noise
+.DS_Store
+*.swp
+
+# NOTE: .terraform.lock.hcl is intentionally committed (provider pinning).

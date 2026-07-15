@@ -1,0 +1,26 @@
+# Terraform state — never commit
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Local provider/module cache & plans
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+crash.log
+crash.*.log
+
+# Override files (local-only tweaks)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Sensitive var files — keep committed tfvars secret-free.
+# Uncomment if you ever add secrets to a tfvars file:
+# *.tfvars
+*.auto.tfvars
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
